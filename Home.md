@@ -1,3 +1,5 @@
-Welcome to the 17ghost wiki!
-### Introductions
-This is a learnner's record.
+## 工作
+### CRM项目
+CRM项目是面向合肥坐席中心的工作平台。
+
+### 直营项目
